@@ -1,0 +1,40 @@
+{
+  "classes": {
+    "anticoagulant": "항응고제(비타민K 길항)",
+    "statin": "스타틴(고지혈증약)",
+    "ccb": "칼슘채널차단제(혈압약)",
+    "metformin": "메트포르민(당뇨약)",
+    "acetaminophen": "아세트아미노펜(해열진통제)",
+    "nitroimidazole": "메트로니다졸계 항생제",
+    "tetracycline": "테트라사이클린/퀴놀론계 항생제",
+    "maoi": "MAO 억제제(항우울/파킨슨)",
+    "ace_arb": "ACE억제제/ARB(혈압약)",
+    "nsaid": "NSAID(소염진통제)",
+    "sedative": "수면제/신경안정제",
+    "thyroid": "갑상선호르몬제"
+  },
+  "drugs": [
+    { "name": "와파린", "aliases": ["쿠마딘", "warfarin"], "class": "anticoagulant", "dose": "2mg" },
+    { "name": "아토르바스타틴", "aliases": ["리피토", "atorvastatin"], "class": "statin", "dose": "20mg" },
+    { "name": "심바스타틴", "aliases": ["조코", "simvastatin"], "class": "statin", "dose": "20mg" },
+    { "name": "로수바스타틴", "aliases": ["크레스토", "rosuvastatin"], "class": "statin", "dose": "10mg" },
+    { "name": "암로디핀", "aliases": ["노바스크", "amlodipine"], "class": "ccb", "dose": "5mg" },
+    { "name": "니페디핀", "aliases": ["아달라트", "nifedipine"], "class": "ccb", "dose": "30mg" },
+    { "name": "펠로디핀", "aliases": ["플렌딜", "felodipine"], "class": "ccb", "dose": "5mg" },
+    { "name": "메트포르민", "aliases": ["글루코파지", "metformin"], "class": "metformin", "dose": "500mg" },
+    { "name": "아세트아미노펜", "aliases": ["타이레놀", "paracetamol", "acetaminophen"], "class": "acetaminophen", "dose": "500mg" },
+    { "name": "메트로니다졸", "aliases": ["플래질", "metronidazole"], "class": "nitroimidazole", "dose": "250mg" },
+    { "name": "독시사이클린", "aliases": ["빅토리", "doxycycline"], "class": "tetracycline", "dose": "100mg" },
+    { "name": "시프로플록사신", "aliases": ["씨프로", "ciprofloxacin"], "class": "tetracycline", "dose": "500mg" },
+    { "name": "페넬진", "aliases": ["나르딜", "phenelzine"], "class": "maoi", "dose": "15mg" },
+    { "name": "라사길린", "aliases": ["아질렉트", "rasagiline"], "class": "maoi", "dose": "1mg" },
+    { "name": "에날라프릴", "aliases": ["레니텍", "enalapril"], "class": "ace_arb", "dose": "5mg" },
+    { "name": "리시노프릴", "aliases": ["제스트릴", "lisinopril"], "class": "ace_arb", "dose": "10mg" },
+    { "name": "로사르탄", "aliases": ["코자", "losartan"], "class": "ace_arb", "dose": "50mg" },
+    { "name": "이부프로펜", "aliases": ["부루펜", "ibuprofen"], "class": "nsaid", "dose": "200mg" },
+    { "name": "나프록센", "aliases": ["탁센", "naproxen"], "class": "nsaid", "dose": "250mg" },
+    { "name": "졸피뎀", "aliases": ["스틸녹스", "zolpidem"], "class": "sedative", "dose": "10mg" },
+    { "name": "알프라졸람", "aliases": ["자낙스", "alprazolam"], "class": "sedative", "dose": "0.25mg" },
+    { "name": "레보티록신", "aliases": ["씬지로이드", "levothyroxine"], "class": "thyroid", "dose": "50mcg" }
+  ]
+}
